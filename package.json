@@ -15,7 +15,7 @@
   "type": "module",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "zod": "^4.6.3"
+    "zod": "^4.6.7"
   },
   "bin": {
     "mac-monitor": "src/index.js"
